@@ -8,7 +8,8 @@ Please take a look around!</h3>
 • <a href="https://github.com/blsingletary/PowerShell-System-Administration-Automation-Lab-Part-1">Powershell System Administration Automation Lab (Part 1)</a>
 
 <h2> 📜 Certifications:</h2>
-• <a href="https://www.credly.com/badges/689f3c8c-4320-4f9c-91d7-2cba47f7800a/public_url">CompTIA Security+
+• <a href="https://www.credly.com/badges/689f3c8c-4320-4f9c-91d7-2cba47f7800a/public_url">CompTIA Security+</a>
+  
 • CompTIA Network+ (In Progress)
 
 <h2> 🤳 Connect with me:</h2>
